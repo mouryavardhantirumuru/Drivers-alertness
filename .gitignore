@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# PyCharm / VS Code / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Results temporary files (keep the directory)
+results/*.tmp
